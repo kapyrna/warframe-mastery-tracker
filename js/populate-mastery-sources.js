@@ -175,16 +175,16 @@
 		const progressLr = document.getElementById("progress-legendary-rank");
 		if (progressMr) {
 			progressMr.value = Math.min(currentMr, 30);
+		}
+		if (progressLr) {
 			if (currentMr > 30) {
 				progressLr.hidden = false; // unhide the LR progress bar if at 30
 			}
-		}
-		if (progressLr) {
 			const possibleMr = xpToMasteryRank(overviewXpPossible);
 			const lrMax = Math.max(possibleMr - 30, 0);
 			progressLr.max = lrMax;
 			progressLr.value = Math.max(currentMr - 30, 0);
-			progressLr.style.maxWidth = (lrMax / possibleMr * 100) + "%";
+			progressLr.style.maxWidth = (lrMax / 30 * 100) + "%";
 		}
 		
 		const progressNextMr = document.getElementById("progress-xp-to-next-mr");
