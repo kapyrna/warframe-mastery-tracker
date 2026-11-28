@@ -168,6 +168,7 @@
 		    const legendaryXpEarned = Math.max(overviewXpTotal - XP_MR30_CAP, 0);
 		    progressLegendaryXp.max = legendaryXpPossible;
 		    progressLegendaryXp.value = legendaryXpEarned;
+			progressLegendaryXp.style.maxWidth = (legendaryXpPossible / (2 * XP_MR30_CAP) * 100) + "%"; // size relative to MR30 requirement
 		}
 		
 		const progressMr = document.getElementById("progress-mastery-rank");
