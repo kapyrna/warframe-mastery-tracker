@@ -145,18 +145,18 @@
 
 					<div class="row" id="row-player-id" hidden> <!--- textbox and button to save player JSON to localStorage -->
 						<input type="text" id="player-id" placeholder="Account ID" maxlength="24" autocomplete="off" spellcheck="false" aria-label="Account ID">
-						<button type="button" id="button-fetch-manual" disabled>Fetch</button> <!-- for manual -->
+						<button type="button" id="button-fetch-manual" disabled title="Runs one-time API query to Warframe servers using the provided player ID">Fetch</button> <!-- for manual -->
 						<button id="button-fetch-automated" type="button" disabled hidden>Fetch</button> <!-- for using the cloudflare worker -->
 					</div>
 					
 					<div class="json-input-row" id="row-json-paste" hidden> <!--- textbox and button to save player JSON to localStorage -->
 						<textarea id="profile-json-input" rows="4" placeholder="Paste profile JSON here…"></textarea>
-						<button type="button" id="button-save-profile" disabled>Import</button>
+						<button type="button" id="button-save-profile" disabled title="Loads player progress from pasted JSON">Import</button>
 					</div>
 					
 					<div class="row">
-						<button type="button" id="button-save-tennodata">Save to file</button>
-						<button type="button" id="button-clear-localstorage" class="danger">Clear data</button>
+						<button type="button" id="button-save-tennodata" disabled title="Save your game data to JSON file">Save to file</button>
+						<button type="button" id="button-clear-localstorage" class="danger" title="Clears all localStorage cookies in this browser session">Clear data</button>
 						{% include theme-toggle.html %} <!-- codeblock is in /_includes -->
 					</div>
 				</details>
